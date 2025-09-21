@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Budget Notes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="notes-app">
+    <h2>💰 Smart Budget Notes</h2>
+
+    <div id="summary">
+      <p><strong>Total Salary After Expenses:</strong> ₹<span id="final-salary">0</span></p>
+      <p><strong>Savings:</strong> ₹<span id="savings">0</span></p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Allocated</th>
+          <th>Spent Today</th>
+          <th>Remaining</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody id="budget-table-body">
+        <!-- Rows added dynamically -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="notes.js"></script>
+</body>
+</html>

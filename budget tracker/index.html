@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Budget Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Salary Input -->
+    <div id="salary-page">
+      <h2>Enter Your Salary</h2>
+      <input type="number" id="salary" placeholder="Enter your salary" />
+      <button onclick="askFamilyDetails()">Next</button>
+    </div>
+
+    <!-- Family Member Count -->
+    <div id="family-page" style="display: none;">
+      <h2>How many members in your family?</h2>
+      <input type="number" id="family-count" placeholder="Number of family members" />
+      <button onclick="askFamilyAges()">Next</button>
+    </div>
+
+    <!-- Family Member Ages -->
+    <div id="age-page" style="display: none;">
+      <h2>Enter the ages of family members:</h2>
+      <div id="age-inputs"></div>
+      <button onclick="askSavings()">Next</button>
+    </div>
+
+    <!-- Savings Page -->
+    <div id="savings-page" style="display: none;">
+      <h2>Enter Savings Percentage</h2>
+      <input type="number" id="savings-percentage" placeholder="Enter percentage" />
+      <button onclick="calculateSavings()">Next</button>
+    </div>
+
+    <!-- Budget Page -->
+    <div id="budget-page" style="display: none;">
+      <h2>Your Budget</h2>
+      <div id="budget-list"></div>
+      <button onclick="goToNotesPage()">Notes</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
